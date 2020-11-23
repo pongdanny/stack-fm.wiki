@@ -2,9 +2,9 @@
 - this is my users table, going to add more soon!
 
 ## Songs
-- this is my songs table, going to add more soon!
-
-| Header | Data Type | Details       |
-|--------|-----------|---------------|
-| userId | integer   |  not null, pk |
-| songId | integer   | not null, pk  |
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | integer   |  not null, pk    |
+| songName    | string    | not null         |
+| artistName  | string    | not null, unique |
+| albumName   | string    | not null         |
