@@ -1,9 +1,9 @@
 # Users
 | Method | Path          | Details of Method      |
 |--------|---------------|------------------------|
-| GET    | /users/userId | navigates to user page |
+| GET    | /users/:userId | navigates to user page |
 
 # Songs
 | Method | Path          | Details of Method |
 |--------|---------------|-------------------|
-| GET    | /songs/songId | navigates user to song |
+| GET    | /songs/:songId | navigates user to song |
