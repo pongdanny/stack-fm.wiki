@@ -2,8 +2,8 @@
 | Column Name | Data Type | Details          |
 |-------------|-----------|------------------|
 | id          | integer   |  not null, pk    |
-| firstName   | string    | not null         |
-| lastName    | string    | not null         |
+| fullname  | string    | not null         |
+| username    | string    | not null, unique         |
 | email       | string    | not null, unique |
 | createdAt   | date      | not null         |
 | updatedAt   | date      | not null         |
